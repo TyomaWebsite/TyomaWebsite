@@ -1,59 +1,59 @@
 <!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b1014">
-  <meta name="description" content="Тёма — голосовой ассистент для Windows. Управление компьютером, работа с файлами и повседневные задачи простыми словами.">
-  <title>Тёма — ваш голос. Его действие.</title>
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
-  <script src="config.js" defer></script>
-  <script src="app.js" defer></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Тёма 3.1 | Голосовой и текстовый ассистент для Windows</title>
+<meta name="description" content="Управляйте компьютером голосом и текстом. Тёма открывает приложения, находит кнопки и нажимает их по команде. Посмотрите демонстрацию и скачайте Тёму для Windows 10 и 11.">
+<meta property="og:title" content="Тёма 3.1 | Управляйте Windows голосом и текстом"><meta property="og:image" content="https://tyomawebsite.github.io/TyomaWebsite/assets/poster.jpg">
+<link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="style.css">
+<script defer src="config.js"></script><script defer src="app.js"></script>
 </head>
-<body>
-  <a class="skip" href="#overview">Перейти к содержимому</a>
-  <header class="header">
-    <a class="brand" href="#overview" aria-label="Тёма — главная"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 10V5h5m12 0h5v5M5 22v5h5m12 0h5v-5M10 12h12v10H10z"/><path class="eyes" d="M13 16v2m6-2v2"/></svg><span>тёма<span class="brand-dot">.</span></span></a>
-    <span class="header-separator"></span><span class="header-label">Голосовой ассистент</span>
-    <nav class="header-nav" aria-label="Главное меню"><a href="#features">Возможности</a><a href="#start">Как начать</a></nav>
-    <a class="header-download" href="#download">Скачать для Windows <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9m-3-3 3 3 3-3M4 13v4h12v-4"/></svg></a>
-    <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="sidebar"><span></span><span></span></button>
-  </header>
-  <div class="layout">
-    <aside id="sidebar" class="sidebar" aria-label="Разделы сайта">
-      <div class="side-label">ЗНАКОМСТВО</div>
-      <nav class="side-nav"><a class="active" href="#overview"><span class="nav-symbol">⌘</span>О проекте</a><a href="#features"><span class="nav-symbol">⊞</span>Возможности</a><a href="#demo"><span class="nav-symbol">⌁</span>В действии</a><a href="#start"><span class="nav-symbol">▷</span>Быстрый старт</a><a href="#download"><span class="nav-symbol">↓</span>Скачать</a></nav>
-      <div class="sidebar-bottom"><span class="version-label">ТЁМА / 3.0</span><p>Меньше кликов.<br>Больше возможностей.</p><span class="platform"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m1 3 6-1v5H1zm7-1 7-1v6H8zM1 8h6v5l-6-1zm7 0h7v7l-7-1z"/></svg>Создан для Windows</span></div>
-    </aside>
-    <main id="content">
-      <section id="overview" class="hero section">
-        <div class="eyebrow"><span></span>ПЕРСОНАЛЬНЫЙ АССИСТЕНТ ДЛЯ WINDOWS</div>
-        <div class="hero-heading"><h1>Ваш голос.<br>Его <span>действие.</span></h1><div class="hero-robot"><img src="assets/robot.png" alt="Пиксельный робот Тёма" width="150" height="150"><span class="robot-shadow"></span><span class="robot-caption">Привет, я Тёма.</span></div></div>
-        <p class="hero-lead">Компьютер, с которым можно поговорить.</p>
-        <p class="hero-description">Тёма помогает открывать приложения, управлять окнами и выполнять повседневные задачи. Просто скажите, что нужно сделать, — ассистент возьмёт это на себя.</p>
-        <div class="hero-actions"><a class="button primary" href="#download"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9m-3-3 3 3 3-3M4 13v4h12v-4"/></svg>Скачать Тёму</a><a class="text-link" href="#demo">Посмотреть, как это работает</a></div>
-        <div class="hero-meta"><span>Windows</span><i></i><span>Голос и текст</span><i></i><span>Локальные ИИ-модели</span></div>
-      </section>
-      <section id="features" class="section features">
-        <div class="section-kicker">ВОЗМОЖНОСТИ</div><h2>Скажите. Тёма поможет.</h2><p class="section-intro">От простых команд до небольших ежедневных дел.</p>
-        <div class="feature-list">
-          <article><span class="feature-icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="15" rx="2"/><path d="M3 9h18m-13-3h.01M7 13h5m-5 3h8"/></svg></span><div><h3>Компьютер под контролем</h3><p>Открытие приложений, переключение окон, управление громкостью и действия с клавиатурой.</p></div><code>«Открой браузер»</code></article>
-          <article><span class="feature-icon"><svg viewBox="0 0 24 24"><path d="M3 7V5h7l2 3h9v12H3zm0 1v12"/><path d="M7 12h10m-10 4h6"/></svg></span><div><h3>Файлы и документы</h3><p>Поиск файлов, работа с папками и помощь с содержимым документов.</p></div><code>«Найди файл»</code></article>
-          <article><span class="feature-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18m-9-9c5 5 5 13 0 18-5-5-5-13 0-18"/></svg></span><div><h3>Интернет и информация</h3><p>Поиск в интернете, управление браузером, прогноз погоды и краткое содержание видео.</p></div><code>«Какая погода?»</code></article>
-          <article><span class="feature-icon"><svg viewBox="0 0 24 24"><path d="M6 17V9a6 6 0 0 1 12 0v8l2 2H4zm4 4h4"/></svg></span><div><h3>Повседневные задачи</h3><p>Напоминания, заметки и собственные команды для повторяющихся действий.</p></div><code>«Напомни через час»</code></article>
-        </div>
-        <div class="accessibility-note"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2"/><path d="M4 10h16m-8 0v6m0-3-5 8m5-8 5 8"/></svg><p><strong>Чтобы компьютер был доступнее.</strong> Голосовое управление и робот-компаньон помогают взаимодействовать с Windows, когда пользоваться мышью или клавиатурой неудобно.</p></div>
-      </section>
-      <section id="demo" class="section demo-section"><div class="section-kicker">В ДЕЙСТВИИ</div><h2>Одна фраза — и вы ближе к делу.</h2><p class="section-intro">Выберите команду, чтобы посмотреть пример диалога.</p>
-        <div class="demo"><div class="demo-toolbar"><span class="demo-title"><span class="tiny-robot">▣</span>ТЁМА</span><span class="demo-badge">ПРИМЕР ДИАЛОГА</span></div><div class="conversation" aria-live="polite" aria-atomic="true"><div class="message user-message"><span class="speaker">Вы</span><p id="demo-command">Тёма, открой калькулятор.</p></div><div class="message assistant-message"><img src="assets/robot.png" alt="" width="32" height="32"><div><span class="speaker">Тёма</span><p id="demo-answer">Открываю калькулятор.</p></div><span class="sound-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div></div><div class="command-picker" role="group" aria-label="Примеры команд"><button class="selected" data-demo="app" aria-pressed="true">Открыть приложение</button><button data-demo="volume" aria-pressed="false">Убавить звук</button><button data-demo="remind" aria-pressed="false">Напомнить о деле</button></div></div>
-      </section>
-      <section id="start" class="section start-section"><div class="section-kicker">БЫСТРЫЙ СТАРТ</div><h2>Познакомьтесь за пару шагов.</h2><div class="steps"><article><span class="step-mark">↓</span><h3>Установите</h3><p>Скачайте установщик для Windows и следуйте подсказкам на экране.</p></article><article><span class="step-mark">⚙</span><h3>Настройте</h3><p>Выберите микрофон, озвучку и ИИ-модель в настройках приложения.</p></article><article><span class="step-mark">⌁</span><h3>Скажите «Тёма»</h3><p>Задайте вопрос или попросите выполнить действие. Команду можно и напечатать.</p></article></div><p class="model-note">Базовые команды работают локально. Для поиска в интернете и облачных сервисов нужно подключение к сети. Возможности ИИ зависят от выбранной модели и настроек.</p></section>
-      <section id="download" class="section download-section"><div class="download-content"><div class="section-kicker">СЛЕДУЮЩИЙ ШАГ</div><h2>Пусть Тёма поможет.</h2><p>Ваш маленький компаньон для больших и маленьких дел.</p><button class="button primary download-button"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9m-3-3 3 3 3-3M4 13v4h12v-4"/></svg>Скачать для Windows</button><span class="download-meta">Установщик .exe · 1,61 ГиБ</span></div><img class="download-robot" src="assets/robot.png" width="108" height="108" alt=""></section>
-      <footer><a class="footer-brand" href="#overview">тёма.</a><span>Голосовой ассистент · Проект 3.0</span><a href="#overview">Наверх</a></footer>
-    </main>
-    <aside class="toc" aria-label="На этой странице"><div>НА ЭТОЙ СТРАНИЦЕ</div><nav><a href="#overview" class="active">О проекте</a><a href="#features">Возможности</a><a href="#demo">В действии</a><a href="#start">Быстрый старт</a><a href="#download">Скачать</a></nav><p>Всё начинается<br>с простого «Тёма».</p></aside>
-  </div>
-  <dialog id="download-dialog" aria-labelledby="dialog-title"><button class="dialog-close" aria-label="Закрыть">×</button><img src="assets/robot.png" alt="" width="64" height="64"><h2 id="dialog-title">Скоро на связи.</h2><p>Установщик готовится к публикации.<br>Ссылка на скачивание появится здесь.</p><button class="button primary dialog-ok">Понятно</button></dialog>
-</body>
-</html>
+<body id="top">
+<svg aria-hidden="true" style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="get" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M10 8l6 4-6 4z" fill="currentColor" stroke-width="1"/></symbol>
+<symbol id="win" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M1 1h10v10H1zm12 0h10v10H13zM1 13h10v10H1zm12 0h10v10H13z"/></symbol>
+</defs></svg>
+<a class="skip" href="#overview">К содержимому</a>
+<header><div class="wrap bar"><a class="brand" href="#top" aria-label="Тёма, начало страницы"><i></i>Тёма</a>
+<nav id="links" aria-label="Навигация"><a href="#features">Возможности</a><a href="#demo">Демонстрация</a><a href="#start">Как начать</a><a href="#faq">Вопросы</a></nav>
+<a class="btn small" href="#download">Скачать <svg><use href="#get"/></svg></a><button hidden id="menu" aria-label="Меню" aria-controls="links" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M2 7h20M2 17h20"/></svg></button></div></header>
+<main class="wrap">
+<section class="hero" id="overview">
+<div class="intro"><div class="kicker"><svg><use href="#win"/></svg> Для Windows 10 и 11 <span>/</span> x64</div>
+<h1>Тёма<img src="assets/version.svg" alt=" 3.1"></h1>
+<h2>Управляйте Windows<br>голосом и текстом</h2>
+<p>Открывайте приложения, находите кнопки и нажимайте их по команде. Не нужно точно наводить курсор.</p>
+<div class="actions"><a class="btn lime" data-install href="https://drive.google.com/file/d/1vzwBWkYc467lEQx1DIAcmhOZItg3H5zT/view?usp=sharing" target="_blank" rel="noopener"><svg><use href="#get"/></svg>Скачать Тёму</a><a class="watch" href="#demo"><svg><use href="#play"/></svg>Смотреть видео</a></div></div>
+<div class="sample" role="group" aria-label="Интерактивный пример управления окном" data-step="0">
+<div class="scene">
+<svg class="swipe" viewBox="0 0 600 450" aria-hidden="true"><path fill="#c8fa62" d="M-20 242Q186 113 615 88L618 226Q294 222 -21 389Z"/></svg>
+<div class="island" aria-hidden="true"><img src="assets/face.png" alt=""><span id="command">Найди кнопку Справка</span><img src="assets/arrow.png" alt=""><img src="assets/stop-right.png" alt=""></div>
+<div class="window" aria-hidden="true"><img src="assets/start4.png" alt=""><img class="help" src="assets/help4.png" alt=""><div class="target"></div><div class="pointer"><svg viewBox="0 0 44 58"><path fill="#205443" stroke="white" stroke-width="3" stroke-linejoin="round" d="M3 3v44l11-12 8 19 10-5-9-18 17-1Z"/></svg><span>Тёма</span></div></div>
+<svg class="doodle" aria-hidden="true" viewBox="0 0 94 83"><path d="M89 71Q44 82 14 21M11 45L12 12 41 29"/></svg><span class="ink" id="ink" aria-hidden="true">Вот она!</span>
+</div>
+<div class="controls" aria-label="Выберите команду" role="group"><button aria-pressed="true">Найди</button><button aria-pressed="false">Нажми</button><button aria-pressed="false">Назад</button></div>
+<p role="status" id="result">Кнопка подсвечена, но не нажата.</p></div>
+</section>
+<section id="features" class="section"><div class="label"><i></i>Возможности</div><h2>Что умеет Тёма?</h2>
+<div class="cards">
+<article><svg viewBox="0 0 40 40"><rect x="14" y="3" width="12" height="23" rx="6"/><path d="M8 17v3a12 12 0 0 0 24 0v-3M20 32v5m-6 0h12"/></svg><h3>Слушает команды</h3><p>Скажите, что нужно открыть. Если Тёма неверно распознал речь, введите команду в панели Island.</p><strong>«Открой калькулятор»</strong></article>
+<article><svg viewBox="0 0 40 40"><path d="M13 5H5v8M27 5h8v8M5 27v8h8M16 15l4 21 5-8 7 8 4-4-7-8 8-3z"/></svg><h3>Показывает кнопки</h3><p>В активном окне Тёма найдёт доступную кнопку по названию и выделит её рамкой на срок до 12 секунд.</p><strong>«Найди кнопку Справка»</strong></article>
+<article><svg viewBox="0 0 40 40"><rect x="4" y="6" width="32" height="27" rx="4"/><path d="M5 15h30M10 11h1m4 0h1m-2 13h12"/></svg><h3>Управляет окнами</h3><p>Проверьте, какое окно сейчас активно, а затем сверните или разверните его без помощи мыши.</p><strong>«Сверни окно»</strong></article>
+</div></section>
+<section id="demo" class="section"><div class="label"><i></i>Демонстрация <span>/</span> 45 секунд</div><h2>Тёма в действии</h2>
+<div class="cinema"><video id="video" controls playsinline preload="none" poster="assets/poster.jpg" aria-label="Тёма ищет кнопку, открывает справку и возвращается назад"><source src="assets/demo.mp4" type="video/mp4"><track kind="captions" label="Русский" srclang="ru" src="assets/commands.vtt"></video><button hidden id="playVideo" class="btn lime"><svg><use href="#play"/></svg>Смотреть видео</button></div>
+<p class="caption">В тестовом окне Тёма находит кнопку «Справка», нажимает её по отдельной команде и возвращается назад.</p></section>
+<section id="start" class="section guide"><div><div class="label"><i></i>Быстрый старт</div><h2>Как начать?</h2></div><ol>
+<li><h3>Установите Тёму</h3><p>Откройте ссылку на Google Диск, скачайте Tema-setup.exe и следуйте инструкциям установщика. При первом запуске дождитесь загрузки компонентов.</p></li>
+<li><h3>Выберите способ ввода</h3><p>Проверьте микрофон в окне запуска или выберите текстовый ввод. Нажмите «Запустить Тёму».</p></li>
+<li><h3>Дайте первую команду</h3><p>Произнесите «Открой калькулятор» или напечатайте команду в верхней панели Island и нажмите Enter.</p></li></ol></section>
+<section class="section guide" id="faq"><div><div class="label"><i></i>Вопросы</div><h2>Полезно знать</h2></div><div class="faqs">
+<details><summary>Что нужно для установки?</summary><p>Компьютер с Windows 10 или 11 (x64), интернет и несколько гигабайт свободного места для компонентов и моделей. Для голосового ввода нужен микрофон.</p></details>
+<details><summary>Можно ли пользоваться без интернета?</summary><p>После настройки базовые команды работают локально. Для диалога без сети понадобится заранее установленная модель Qwen и llama.cpp. Для сайтов и GigaChat нужен интернет.</p></details>
+<details><summary>Что делать, если кнопка не найдена?</summary><p>Проверьте активное окно командой «Назови окно» и повторите поиск. Некоторые программы не передают Windows названия своих кнопок. В этом случае Тёма не сможет найти их по имени.</p></details>
+<details><summary>Как остановить команду?</summary><p>Нажмите «Стоп» в панели Island или клавишу Esc, когда курсор ввода в панели. Это прервёт ожидающие действия, но не отменит уже выполненные.</p></details>
+</div></section>
+<section id="download"><div><div class="label"><i></i>Windows 10 и 11 <span>/</span> x64</div><h2>Скачать Тёму <img src="assets/version.svg" alt="3.1"></h2></div><div><a class="btn lime" data-install href="https://drive.google.com/file/d/1vzwBWkYc467lEQx1DIAcmhOZItg3H5zT/view?usp=sharing" target="_blank" rel="noopener"><svg><use href="#get"/></svg>Скачать для Windows</a><p>Google Диск · .exe · 1,3 МБ</p></div></section>
+</main><footer class="wrap"><a href="#top" class="brand"><i></i>Тёма</a><span>Владислав Штарклов</span><a href="#top">Наверх ↑</a></footer>
+</body></html>
